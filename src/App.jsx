@@ -8,10 +8,10 @@ import "./App.css"
 const App = () => {
   return (
     <>
-      <Header />
-      <Hero />
+      <Header  />
+      <Hero    />
       <Section />
-      <Footer />
+      <Footer  />
     </>
   )
 }
